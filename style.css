@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: calibri;
+}
+table{
+    margin: 0 auto;
+}
+
+nav{
+    background: linear-gradient(to right,#751c1c,#1e2b44);
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+#tt{height: 40px;
+    margin: 10px;
+}
+#yt{height: 41px; width: 38px;
+    margin: 10px;
+}
+#ig{height: 40px; width: 40px;
+    margin: 10px;
+}
+#ikoku{background: linear-gradient(to right,#2b2858,#521a1a);
+    text-align: center;
+}
+#nikki{background: linear-gradient(to right,#2b2858,#521a1a);
+}
+nav ul{
+    list-style: none;
+    display: flex;
+}
+
+nav ul li{
+    margin: 0 15px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
